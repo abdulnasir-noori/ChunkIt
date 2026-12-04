@@ -1,4 +1,4 @@
-# Student Assignment Tracker (ECE1779)
+# ChunkIt: Student Assignment Tracker (ECE1779)
 
 React + Express + PostgreSQL in Docker, deployed with Docker Swarm on DigitalOcean.
 
@@ -18,12 +18,11 @@ To wipe the database: `docker compose down -v`.
 
 | File | What it holds |
 |---|---|
-| `backend/server.js` | SKELETON: schema, DB startup and health are done; auth, courses, assignments, sub-assignments, progress are `TO-DO` (routes return 501) |
-| `backend/notifier.js` | SKELETON: scheduling done; `sendEmail()` and `run()` are `TO-DO` |
-| `frontend/src/App.jsx` | Login, dashboard, assignments + sub-tasks, courses, calendar |
-| `frontend/index.html` | Page shell and all CSS |
-| `docker-compose.yml` / `docker-stack.yml` | Local dev / Swarm deployment |
-| `.github/workflows/deploy.yml` | Test, build, push images, deploy |
+| `backend/server.js` | Main backend file which includes schema, DB startup, health, auth, courses, assignments, sub-assignments, and progress. |
+| `backend/notifier.js` | Notifier for sending reminder emails for assignments which have an upcoming deadline. |
+| `frontend/src/App.jsx` | Login, dashboard, assignments + sub-tasks, courses, calendar. |
+| `frontend/index.html` | Page shell and all CSS. |
+| `docker-compose.yml` / `docker-stack.yml` | Local dev / Swarm deployment. |
 
 ## API (all under /api; everything except /auth/* and /health needs `Authorization: Bearer <token>`)
 
