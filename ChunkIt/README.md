@@ -142,28 +142,34 @@ Without a Resend API key (or with `EMAIL_MODE=log`), the notifier prints each em
 1) Click "Need an account? Register".
 2) Type your email and create a new password in the corresponding fields.
 2) Click "Register".
+![](docs/register_login.png)
 
 ### 6.2 Manage courses
 1) Fill in corresponding fields: course name, course code (optional), and choose a color.
 2) Click "Add".
+![](docs/manage_courses.png)
 
 ### 6.3 Create and edit assignments
 1) Fill in the corresponding fields: title, choose course code (optional), set due date, and choose priority.
 2) Click "Add".
+![](docs/create_assignment.png)
 
 ### 6.4 Break an assignment into sub-tasks and track progress
 1) Click "Sub-tasks (0/0)".
 2) Add subtasks.
 3) Check boxes for any subtasks which are done (progress bar should automatically update).
+![](docs/assignment_subtasks.png)
+![](docs/assignment_subtasks_progress.png)
 
 ### 6.5 Dashboard: upcoming and overdue
-
+![](docs/dashboard.png)
 
 ### 6.6 Calendar view
-
+![](docs/calendar_view.png)
 
 ### 6.7 Email reminders
 For any uncompleted assignments which are due less than 48 hours, you should receive an email reminder (Note: this currently only works for an email which has an associated Resend account, and uses that API key inside the .env file. Both emails have to be matching. For real deployment this would be modified.)
+![](docs/email_reminder.png)
 
 ---
 
