@@ -5,9 +5,7 @@ It is a React + Express + PostgreSQL application, containerized with Docker and 
 
 ## Video Demo
 
-> TODO: video URL
-
-**Video:** <URL>
+**Video:** https://drive.google.com/file/d/1ZNiWY2LyxNNJCUaNe6-zoV2YKSH5Tx3j/view?usp=sharing
 
 ---
 
@@ -16,7 +14,7 @@ It is a React + Express + PostgreSQL application, containerized with Docker and 
 | Name | Student Number | Email |
 |---|---|---|
 | Mahmoud Anklis | 1005198313 | mahmoud.anklis@mail.utoronto.ca |
-| Abdul Nasir Noori | TODO | TODO |
+| Abdul Nasir Noori | 1007245009 | nasir.noori@mail.utoronto.ca |
 
 ---
 
@@ -140,28 +138,32 @@ Without a Resend API key (or with `EMAIL_MODE=log`), the notifier prints each em
 
 ## 6. User Guide
 
-> TODO: one short subsection per feature, each with a screenshot (store images in the repo, e.g. `docs/screenshots/`).
-
 ### 6.1 Register and log in
-> TODO: steps + screenshot
+1) Click "Need an account? Register".
+2) Type your email and create a new password in the corresponding fields.
+2) Click "Register".
 
 ### 6.2 Manage courses
-> TODO
+1) Fill in corresponding fields: course name, course code (optional), and choose a color.
+2) Click "Add".
 
 ### 6.3 Create and edit assignments
-> TODO
+1) Fill in the corresponding fields: title, choose course code (optional), set due date, and choose priority.
+2) Click "Add".
 
 ### 6.4 Break an assignment into sub-tasks and track progress
-> TODO
+1) Click "Sub-tasks (0/0)".
+2) Add subtasks.
+3) Check boxes for any subtasks which are done (progress bar should automatically update).
 
 ### 6.5 Dashboard: upcoming and overdue
-> TODO
+
 
 ### 6.6 Calendar view
-> TODO
+
 
 ### 6.7 Email reminders
-> TODO
+For any uncompleted assignments which are due less than 48 hours, you should receive an email reminder (Note: this currently only works for an email which has an associated Resend account, and uses that API key inside the .env file. Both emails have to be matching. For real deployment this would be modified.)
 
 ---
 
