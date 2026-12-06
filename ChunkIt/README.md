@@ -352,7 +352,7 @@ All paths are relative to the `ChunkIt/` app folder.
 
 ## 8. Deployment Information
 
-**Live URL:** TODO `http://<droplet-ip>` or a domain
+**Live URL:** http://201.79.151.95
 
 ---
 
@@ -421,19 +421,22 @@ Responsibilities changed somewhat from the proposal. Abdul Nasir set up the back
 In the same commit he changed the local backend port mapping to `8000:4000`.
 
 **Cloud deployment** (`74992e5`):
-- documented the Swarm deployment steps.
+- Pushed images to Docker Hub.
+- Digital Ocean setup: created 2 droplets, 1 volume, cloud firewall.
+- Setup Docker and Swarm.
+- Attached the Volume and labelled the database node;
+- Deployed the stack.
+- Setup Monitoring and alert policies.
+- Tested.
 
-TODO (Abdul Nasir): describe the DigitalOcean work, which isn't visible in git:
-- Droplets, joining the Swarm;
-- attaching the Volume and labelling the database node;
-- pushing images to Docker Hub;
-- setting up Monitoring and alert policies.
+**Presentation (with Mahmoud):**
+Prepared and presented the live demo. Also presented the architecture, the email notifier advanced feature, and the remaining work and completion plan.
 
-**Documentation** (`aeec31f`): revised the earlier README.
+**Video demo.**
+Completed the entire video demo.
 
-**Presentation (with Mahmoud).** Prepared and presented the live demo. Also presented the architecture, the email notifier advanced feature, and the remaining work and completion plan.
-
-**Final report (with Mahmoud).** Worked on the user guide and filmed the live video demo.
+**Final report (with Mahmoud).**
+Worked on the user guide section and contributed to the lessons learned section.
 
 ---
 
@@ -462,11 +465,9 @@ TODO (Abdul Nasir): describe the DigitalOcean work, which isn't visible in git:
 Next steps would be automated database backups, an automated API test suite, HTTPS, and shorter-lived tokens.
 
 ### 11.2 Cloud deployment and notifier
-
-> TODO: lessons from the Swarm deployment, the DigitalOcean Volume, monitoring and the notifier.
+- Learned about the cloud deployment process, from setup to connecting components, and testing.
+- Learned about email reminder setup using Resend API.
 
 ### 11.3 Concluding remarks
 
 ChunkIt meets its original goal: one place where a student can break assignments into chunks, see real progress and get reminded before deadlines. It runs as a containerized, stateful system that survives redeployment and runs replicated on Docker Swarm. We deliberately reduced the scope: we dropped the planned CI/CD pipeline so we could make our two advanced features, email reminders and security, work reliably rather than add a third feature that was only half finished. The biggest takeaway was that most of the work in a cloud-native application is about where the state lives and who is allowed to touch it.
-
-> TODO: optional sentence from the deployment side.
