@@ -392,7 +392,7 @@ Responsibilities changed somewhat from the proposal. Abdul Nasir set up the back
   - the sub-task routes;
   - an ownership guard, since sub-tasks are owned through their parent assignment;
   - `recalc()`, which recomputes an assignment's progress and status whenever its sub-tasks change.
-- **Security:** the authentication and authorization design described in §5.3.
+- **Security:** the authentication and authorization implementation described in §5.3.
 
 **Testing.** Wrote and ran curl test cases for each step, including error and cross-user cases, before committing. Re-ran the full verification on a fresh database before submission (§7.6).
 
